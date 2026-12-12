@@ -10,7 +10,7 @@ hi im rin and i love satoru and satoru loves me
   <summary>byi</summary> 
   i have mental ill so iwc but ig im nice to talk.
  i really dont have dni bc ill avoidant you freely.
- actually im in real relationship with satoru awww #boyfrienddat ily my bf final boss
+ actually im in real relationship with satoru awww #husbanddat
 </details>
 
 </details>
